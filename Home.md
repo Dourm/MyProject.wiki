@@ -1,10 +1,10 @@
-###接口文档V0.1
+##接口文档V0.1
 
 ####创建接口
-* URL : `/v01/articles`
+* URL : `http://api.yosneaker.com/v01/articles`
 * Method : POST
 
-####参数
+#####参数
 
 ```javascript
  {
@@ -27,10 +27,43 @@
 }
 
 ```
-####响应
+#####响应
 ```javascript
      {
         'type':'SUCCESS',
-        'content':{'articleid':1}
+        'content':1 //测评id
      }
 ```
+
+####上传图片
+
+* URL : `http://api.yosneaker.com/resources`
+* Method : POST
+
+#####参数
+
+```javascript
+ {
+     'name':'文件名',
+     'image':'文件BASE64字符串',
+     'extension':'文件扩展名'
+}
+
+```
+#####响应
+```javascript
+     {
+        'type':'SUCCESS',
+        'content':'图片的绝对路径'
+     }
+```
+
+
+####获取图片
+* URL : `http://api.yosneaker.com/resources/generic/{图片的绝对路径}`
+* Method : GET
+
+#####参数
+无
+#####响应
+二进制流
