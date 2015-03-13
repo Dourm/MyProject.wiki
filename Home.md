@@ -64,6 +64,41 @@
 * Method : GET
 
 #####参数
-无
+{图片的绝对路径}
 #####响应
 二进制流
+
+####获取热门测评
+
+* URL : `http://api.yosneaker.com/articles/public`
+* Method : Get
+
+#####参数
+<table>
+<tr>
+<td>名称</td><td>类型</td><td>必填</td><td>说明</td>
+<td>page</td><td>int</td><td>否</td><td>当前页</td>
+<td>rows</td><td>int<td>否</td><td>返回条数,默认十条</td>
+</tr>
+</table>
+
+#####响应
+
+```javascript
+{
+    'articles':[
+        {
+
+             'articleTitle':'标题',
+
+             'articleLevel':5,//星级
+
+             'articleImages':'封面地址'
+
+             'articleAuthorId':10,//作者id
+
+             'articleCreateTime':'2015'//创建时间
+        }],
+    'total':100
+}
+```
