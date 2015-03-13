@@ -19,10 +19,10 @@
      'articleModelId',1//型号id
      'items':[
          {
-        'itemTitle':'测评项标题',
-        'itemLevel':5,//测评项星级
-        'itemContent':'内容'
-        'itemImages':'图片地址,以逗号隔开,最多六张'
+           'itemTitle':'测评项标题',
+           'itemLevel':5,//测评项星级
+           'itemContent':'内容'
+           'itemImages':'图片地址,以逗号隔开,最多六张'
          }]
 }
 
@@ -47,7 +47,7 @@
      'name':'文件名',
      'image':'文件BASE64字符串',
      'extension':'文件扩展名'
-}
+ }
 
 ```
 #####响应
