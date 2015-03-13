@@ -77,8 +77,12 @@
 <table>
 <tr>
 <td>名称</td><td>类型</td><td>必填</td><td>说明</td>
+<tr>
 <td>page</td><td>int</td><td>否</td><td>当前页</td>
+</tr>
+<tr>
 <td>rows</td><td>int<td>否</td><td>返回条数,默认十条</td>
+</tr>
 </tr>
 </table>
 
