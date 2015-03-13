@@ -132,11 +132,11 @@
        "articleLevel":2,  --星级
        "articleAuthorId",1 --作者id
 },
-  "model":{
+  "model":{  --型号
      "modelId":1,
      "modelName":"Air"
 },
-  "brand":{
+  "brand":{  --品牌信息
      "brandId",1
      "brandName":"Nike"
 },
