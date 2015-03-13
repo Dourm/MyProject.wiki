@@ -92,6 +92,7 @@
 {
     'articles':[
         {
+             'articleId':'测评ID',
 
              'articleTitle':'标题',
 
@@ -105,4 +106,70 @@
         }],
     'total':100
 }
+```
+
+####获取测评详情
+
+* URL : `http://api.yosneaker.com/articles/{articleid}`
+* Method : Get
+
+#####参数
+
+{articleid}
+
+#####响应
+
+```javascript
+{
+  "article":{
+       "id":1024,
+       "articleImages":"http://",  --封页图片地址
+       "articleCreateTime":"2014-05-21",  --发布时间
+       "articleReadCount":234,   --阅读数
+       "articleTitle":"",  --标题
+       "articleComment":"",  --总评
+       "articleDescription":"", --描述
+       "articleLevel":2,  --星级
+       "articleAuthorId",1 --作者id
+},
+  "model":{
+     "modelId":1,
+     "modelName":"Air"
+},
+  "brand":{
+     "brandId",1
+     "brandName":"Nike"
+},
+  "authorInfo":{    --作者信息
+   "thumbnail_portrait":http:",  --缩略头像
+   "accountInfo":{    --个人数据
+    "height":"120cm",   -- 身高
+    "weight":"50kg",  -- 体重
+    "dump":"100m"  --弹跳
+},
+  "intendInfo":{  --产品意向数据
+    "wantCount":102,   --想入人数
+    "buyCount":100    --已入人数
+    "wantAccounts":[{"id":10, "thumbnail_portrait":""}],
+    "buyAccounts":[{"id":10, "thumbnail_portrait":""}]
+},
+  "items":[{   --测评项数据
+   "id":10,  --id
+   "title":"",  --测评项标题
+   "level":10,  --星级
+   "images_urls":[""],  --图片地址列表
+   "content":""  --描述
+}],
+  "hotComments":[{  --热门评论
+   "articleCommentId":100,    --评论id
+   "articleCommentContent":"",   --评论内容
+   "articleCommentPublishTime":"2014-10-25",  --发布时间
+   "articleCommentTopNumber":10,   --点亮数
+   "accountInfo":{  --评论者信息
+       "id":100,   --id
+       "name":"",  --名字
+       "thumbnail_portrait":""  --缩略头像
+    }
+  }]
+} 
 ```
