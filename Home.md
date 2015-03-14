@@ -208,6 +208,7 @@
 {brandId}
 
 #####响应
+```javascript
 {
   'models':[{
     'modelId':1,
@@ -217,7 +218,7 @@
     'brandId':1
   }]  
 }
-
+```
 ####根据关键字模糊查询型号列表
 
 * URL : `http://api.yosneaker.com/models/{keyword}`
@@ -229,6 +230,7 @@ keyword:{关键字}
 eg:`http://api.yosneaker.com/models/Zoom Kob`
 
 #####响应
+```javascript
 {
   'models':[{
     'modelId':1,
@@ -238,3 +240,4 @@ eg:`http://api.yosneaker.com/models/Zoom Kob`
     'brandId':1
   }]  
 }
+```
