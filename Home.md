@@ -174,3 +174,67 @@
   }]
 } 
 ```
+
+####获取品牌标签
+
+* URL : `http://api.yosneaker.com/brands`
+* Method : Get
+
+#####参数
+无
+#####响应
+
+```javascript
+{
+   'brands':[
+      {
+        'brandId':1,
+        'brandName':'Nike'
+      },
+      {
+        'brandId':2,
+        'brandName':'阿迪达斯'
+      }
+    ]
+}
+```
+
+####根据品牌id获取型号列表
+
+* URL : `http://api.yosneaker.com/brands/{brandId}/models`
+* Method : Get
+
+#####参数
+{brandId}
+
+#####响应
+{
+  'models':[{
+    'modelId':1,
+    'modelName':'Zoom Kobe 1',
+    'modelSeries':'',
+    'modelStory':'',
+    'brandId':1
+  }]  
+}
+
+####根据关键字模糊查询型号列表
+
+* URL : `http://api.yosneaker.com/models/{keyword}`
+* Method : Get
+
+#####参数
+keyword:{关键字}
+
+eg:`http://api.yosneaker.com/models/Zoom Kob`
+
+#####响应
+{
+  'models':[{
+    'modelId':1,
+    'modelName':'Zoom Kobe 1',
+    'modelSeries':'',
+    'modelStory':'',
+    'brandId':1
+  }]  
+}
