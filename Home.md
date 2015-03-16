@@ -1,7 +1,7 @@
 ##接口文档V0.1
 
 ####创建接口
-* URL : `http://api.yosneaker.com/v01/articles`
+* URL : `http://api.yosneaker.com/store/articles`
 * Method : POST
 
 #####参数
@@ -37,7 +37,7 @@
 
 ####上传图片
 
-* URL : `http://api.yosneaker.com/resources`
+* URL : `http://api.yosneaker.com/upload/resources`
 * Method : POST
 
 #####参数
@@ -60,7 +60,7 @@
 
 
 ####获取图片
-* URL : `http://api.yosneaker.com/resources/generic/{图片的绝对路径}`
+* URL : `http://api.yosneaker.com/upload/resources/generic/{图片的绝对路径}`
 * Method : GET
 
 #####参数
@@ -70,7 +70,7 @@
 
 ####获取热门测评
 
-* URL : `http://api.yosneaker.com/articles/public`
+* URL : `http://api.yosneaker.com/store/articles/public`
 * Method : Get
 
 #####参数
@@ -110,7 +110,7 @@
 
 ####获取测评详情
 
-* URL : `http://api.yosneaker.com/articles/{articleid}`
+* URL : `http://api.yosneaker.com/store/articles/{articleid}`
 * Method : Get
 
 #####参数
@@ -177,7 +177,7 @@
 
 ####获取品牌标签
 
-* URL : `http://api.yosneaker.com/brands`
+* URL : `http://api.yosneaker.com/store/brands`
 * Method : Get
 
 #####参数
@@ -201,7 +201,7 @@
 
 ####根据品牌id获取型号列表
 
-* URL : `http://api.yosneaker.com/brands/{brandId}/models`
+* URL : `http://api.yosneaker.com/store/brands/{brandId}/models`
 * Method : Get
 
 #####参数
@@ -221,13 +221,13 @@
 ```
 ####根据关键字模糊查询型号列表
 
-* URL : `http://api.yosneaker.com/models/{keyword}`
+* URL : `http://api.yosneaker.com/store/models/{keyword}`
 * Method : Get
 
 #####参数
 keyword:{关键字}
 
-eg:`http://api.yosneaker.com/models/Zoom Kob`
+eg:`http://api.yosneaker.com/store/models/Zoom Kob`
 
 #####响应
 ```javascript
