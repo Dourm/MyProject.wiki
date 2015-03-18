@@ -8,22 +8,29 @@
 
 ```javascript
  {
-     'articleTitle':'标题',
-     'articleDescription':'简介',
-     'articleComment':'评论',
-     'articleLevel':5,//星级
-     'articleImages':'封面地址'
-     'articleAuthorId':10,//作者id
-     'articleCreateTime':'创建时间',
-     'articleTrademarkId':1,//品牌id
-     'articleModelId',1//型号id
-     'items':[
-         {
-           'itemTitle':'测评项标题',
-           'itemLevel':5,//测评项星级
-           'itemContent':'内容'
-           'itemImages':'图片地址,以逗号隔开,最多六张'
-         }]
+    "articleTitle": "标题",
+    "articleDescription": "简介",
+    "articleComment": "评论",
+    "articleLevel": 5,
+    "articleImages": "http://yosneaker.com/upload/resources/generic/g1/M00/00/00/rB8cPFUGt5uAZOqZABERkp8NnYg942.jpg",
+    "articleAuthorId": 10,
+    "articleCreateTime": "2015-12-12",
+    "articleTrademarkId": 1,
+    "articleModelId": 1,
+    "items": [
+        {
+            "itemTitle": "测评项标题",
+            "itemLevel": 5,
+            "itemContent": "内容",
+            "itemImages": "http://yosneaker.com/upload/resources/generic/g1/M00/00/00/rB8cPFT-6EKAOdT_AAHe4oEsqCQ312.jpg"
+        },
+        {
+            "itemTitle": "测评项标题2",
+            "itemLevel": 1,
+            "itemContent": "内容2",
+            "itemImages": "http://yosneaker.com/upload/resources/generic/g1/M00/00/00/rB8cPFUJZtSAUcXtAAHe4oEsqCQ490.jpg"
+        }
+    ]
 }
 
 ```
