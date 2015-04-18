@@ -309,3 +309,42 @@
   }]  
 }
 ```
+
+
+####对鞋子型号的意向,可以是已入(1),和想入(0)
+
+* URL : `http://api.yosneaker.com/store/models/action/want`
+* Method : Get
+
+#####参数
+<table>
+<tr>
+<td>名称</td><td>类型</td><td>必填</td><td>说明</td>
+<tr>
+<td>intentionModelId</td><td>int</td><td>是</td><td>鞋子型号ID</td>
+</tr>
+<tr>
+<td>intentionAccountId</td><td>int<td>是</td><td>用户id</td>
+</tr>
+<tr>
+<td>intentionArticleType</td><td>int<td>是</td><td>已入(值为1),和想入(值为0)</td>
+</tr>
+</tr>
+</table>
+
+```javascript
+{
+    'intentionModelId':1,
+    'intentionAccountId':1,
+    'intentionArticleType':0
+}
+```
+
+
+#####响应
+```javascript
+     {
+        'type':'SUCCESS',
+        'content':1 //评论id
+     }
+```
