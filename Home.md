@@ -115,6 +115,28 @@
 }
 ```
 
+####添加评论接口
+* URL : `http://api.yosneaker.com/store/comments`
+* Method : POST
+
+#####参数
+
+```javascript
+ {
+    "articleCommentArticleId": "测评ID(int)",
+    "articleCommentContent": "评论内容",
+    "articleCommentAccountId": "作者ID(int)",
+    "articleCommentToUserId": "被回复人的ID"
+}
+```
+#####响应
+```javascript
+     {
+        'type':'SUCCESS',
+        'content':1 //评论id
+     }
+```
+
 ####获取测评详情
 
 * URL : `http://api.yosneaker.com/store/articles/{articleid}`
