@@ -1,6 +1,6 @@
 ##接口文档V0.1
 
-####创建接口
+####创建测评接口
 * URL : `http://api.yosneaker.com/store/articles`
 * Method : POST
 
@@ -42,39 +42,6 @@
      }
 ```
 
-####上传图片
-
-* URL : `http://api.yosneaker.com/upload/resources`
-* Method : POST
-
-#####参数
-
-```javascript
- {
-     'name':'文件名',
-     'image':'文件BASE64字符串',
-     'extension':'文件扩展名'
- }
-
-```
-#####响应
-```javascript
-     {
-        'type':'SUCCESS',
-        'content':'图片的绝对路径'
-     }
-```
-
-
-####获取图片
-* URL : `http://api.yosneaker.com/upload/resources/generic/{图片的绝对路径}`
-* Method : GET
-
-#####参数
-{图片的绝对路径}
-#####响应
-二进制流
-
 ####获取热门测评
 
 * URL : `http://api.yosneaker.com/store/articles/public`
@@ -115,27 +82,6 @@
 }
 ```
 
-####添加评论接口
-* URL : `http://api.yosneaker.com/store/comments`
-* Method : POST
-
-#####参数
-
-```javascript
- {
-    "articleCommentArticleId": "测评ID(int)",
-    "articleCommentContent": "评论内容",
-    "articleCommentAccountId": "作者ID(int)",
-    "articleCommentToUserId": "被回复人的ID"
-}
-```
-#####响应
-```javascript
-     {
-        'type':'SUCCESS',
-        'content':1 //评论id
-     }
-```
 
 ####获取测评详情
 
@@ -204,6 +150,111 @@
 } 
 ```
 
+
+####添加评论接口
+* URL : `http://api.yosneaker.com/store/comments`
+* Method : POST
+
+#####参数
+
+```javascript
+ {
+    "articleCommentArticleId": "测评ID(int)",
+    "articleCommentContent": "评论内容",
+    "articleCommentAccountId": "作者ID(int)",
+    "articleCommentToUserId": "被回复人的ID"
+}
+```
+#####响应
+```javascript
+     {
+        'type':'SUCCESS',
+        'content':1 //评论id
+     }
+```
+
+
+####根据测评ID分页获取评论列表
+
+* URL : `http://api.yosneaker.com/store/articles/{articleID}/comments?page=1&row=10`
+* Method : Get
+
+#####参数
+<table>
+<tr>
+<td>名称</td><td>类型</td><td>必填</td><td>说明</td>
+<tr>
+<td>page</td><td>int</td><td>否</td><td>当前页</td>
+</tr>
+<tr>
+<td>rows</td><td>int<td>否</td><td>返回条数,默认十条</td>
+</tr>
+</tr>
+</table>
+
+#####响应
+
+```javascript
+{
+    'comments':[
+        {
+             'articleCommentId':'评论ID(INT)',
+
+             'articleCommentContent':'评论内容',
+
+             'articleCommentPublishTime':'评论时间',
+
+             'articleCommentTopNumber':'点赞数目'
+
+             'articleCommentArticleId':10,//测评id
+
+             'articleCommentAccount':{ //评论人信息
+                'accountId':1 //用户ID
+                'accountUsername' :'rainy' //用户名
+                'accountImages' : 'href' //用户头像
+              }
+        }],
+    'total':100
+}
+```
+
+####上传图片
+
+* URL : `http://api.yosneaker.com/upload/resources`
+* Method : POST
+
+#####参数
+
+```javascript
+ {
+     'name':'文件名',
+     'image':'文件BASE64字符串',
+     'extension':'文件扩展名'
+ }
+
+```
+#####响应
+```javascript
+     {
+        'type':'SUCCESS',
+        'content':'图片的绝对路径'
+     }
+```
+
+
+####获取图片
+* URL : `http://api.yosneaker.com/upload/resources/generic/{图片的绝对路径}`
+* Method : GET
+
+#####参数
+{图片的绝对路径}
+#####响应
+二进制流
+
+
+
+
+
 ####获取品牌标签
 
 * URL : `http://api.yosneaker.com/store/brands`
@@ -228,35 +279,23 @@
 }
 ```
 
-####根据品牌id获取型号列表
+####根据品牌ID和关键字模糊查询型号列表
 
-* URL : `http://api.yosneaker.com/store/brands/{brandId}/models`
+* URL : `http://api.yosneaker.com/store/brands/{brandId}/models?keyword='哈哈'`
 * Method : Get
 
 #####参数
-{brandId}
-
-#####响应
-```javascript
-{
-  'models':[{
-    'modelId':1,
-    'modelName':'Zoom Kobe 1',
-    'modelSeries':'',
-    'modelStory':'',
-    'brandId':1
-  }]  
-}
-```
-####根据关键字模糊查询型号列表
-
-* URL : `http://api.yosneaker.com/store/models/{keyword}`
-* Method : Get
-
-#####参数
-keyword:{关键字}
-
-eg:`http://api.yosneaker.com/store/models/Zoom Kob`
+<table>
+<tr>
+<td>名称</td><td>类型</td><td>必填</td><td>说明</td>
+<tr>
+<td>brandId</td><td>int</td><td>是</td><td>品牌ID</td>
+</tr>
+<tr>
+<td>keyword</td><td>int<td>否</td><td>关键字</td>
+</tr>
+</tr>
+</table>
 
 #####响应
 ```javascript
